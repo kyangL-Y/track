@@ -1,0 +1,388 @@
+/**
+ * 飞书多维表格 (Bitable) 主题
+ * 基于 Semi Design 设计语言
+ * 品牌色: #1456F0 | 中性色: #1F2329
+ */
+
+:root,
+.theme-feishu {
+  /* ── 品牌色 ──────────────────────────────── */
+  --st-brand:            #1456F0;
+  --st-brand-light:      #E8EDFF;
+  --st-brand-hover:      #1249CC;
+  --st-brand-active:     #0D3BA8;
+  --st-brand-text:       #ffffff;
+
+  /* ── 功能色 ──────────────────────────────── */
+  --st-success:          #00B42A;
+  --st-success-light:    #E8FFEA;
+  --st-warning:          #FF7D00;
+  --st-warning-light:    #FFF3E8;
+  --st-danger:           #F53F3F;
+  --st-danger-light:     #FFECE8;
+  --st-info:             #165DFF;
+  --st-info-light:       #E8F3FF;
+
+  /* ── 背景色 ──────────────────────────────── */
+  --st-bg-app:           #f0f2f5;
+  --st-bg-surface:       #ffffff;
+  --st-bg-elevated:      #ffffff;
+  --st-bg-sunken:        #f5f6f7;
+  --st-bg-hover:         #f5f6f7;
+  --st-bg-active:        #e8edff;
+  --st-bg-overlay:       rgba(0, 0, 0, 0.5);
+  --st-bg-sidebar:       #ffffff;
+  --st-bg-header:        #f5f6f7;
+  --st-bg-row-stripe:    #fafafa;
+  --st-bg-row-hover:     #f5f6f7;
+  --st-bg-row-selected:  #e8edff;
+  --st-bg-cell-selected: rgba(20, 86, 240, 0.08);
+  --st-bg-freeze:        #fafbff;
+
+  /* ── 文字色 ──────────────────────────────── */
+  --st-text-primary:     #1f2329;
+  --st-text-secondary:   #646a73;
+  --st-text-muted:       #8f959e;
+  --st-text-disabled:    #c9cdd4;
+  --st-text-link:        #1456F0;
+  --st-text-inverse:     #ffffff;
+
+  /* ── 边框色 ──────────────────────────────── */
+  --st-border:           #dee0e3;
+  --st-border-light:     #f0f1f2;
+  --st-border-strong:    #c9cdd4;
+  --st-border-brand:     #1456F0;
+  --st-border-focus:     #1456F0;
+
+  /* ── 表格专属 ────────────────────────────── */
+  --st-col-header-bg:    #f5f6f7;
+  --st-col-header-color: #1f2329;
+  --st-col-header-font:  500;
+  --st-row-num-width:    48px;
+  --st-row-num-bg:       #f5f6f7;
+  --st-cell-border:      #dee0e3;
+  --st-freeze-shadow:    4px 0 8px rgba(31, 35, 41, 0.12);
+  --st-row-add-bg:       #f5f6f7;
+  --st-row-add-color:    #8f959e;
+
+  /* ── 行高 ────────────────────────────────── */
+  --st-row-height-compact:     32px;
+  --st-row-height-standard:    42px;
+  --st-row-height-comfortable: 56px;
+  --st-row-height:             var(--st-row-height-standard);
+
+  /* ── 布局尺寸 ────────────────────────────── */
+  --st-sidebar-width:    240px;
+  --st-header-height:    48px;
+  --st-tabs-height:      40px;
+  --st-toolbar-height:   40px;
+  --st-cell-padding-x:   12px;
+  --st-cell-padding-y:   8px;
+  --st-col-min-width:    100px;
+  --st-col-default-width:160px;
+
+  /* ── 圆角 ────────────────────────────────── */
+  --st-radius-xs:        2px;
+  --st-radius-sm:        4px;
+  --st-radius-md:        6px;
+  --st-radius-lg:        8px;
+  --st-radius-xl:        12px;
+  --st-radius-full:      999px;
+
+  /* ── 阴影 ────────────────────────────────── */
+  --st-shadow-sm:        0 1px 4px rgba(31, 35, 41, 0.10);
+  --st-shadow-md:        0 4px 12px rgba(31, 35, 41, 0.12);
+  --st-shadow-lg:        0 8px 24px rgba(31, 35, 41, 0.16);
+  --st-shadow-xl:        0 16px 40px rgba(31, 35, 41, 0.20);
+  --st-shadow-dropdown:  0 4px 16px rgba(31, 35, 41, 0.14);
+  --st-shadow-brand:     0 4px 12px rgba(20, 86, 240, 0.24);
+
+  /* ── 字体 ────────────────────────────────── */
+  --st-font-family:      -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  --st-text-xs:          11px;
+  --st-text-sm:          12px;
+  --st-text-base:        13px;
+  --st-text-md:          14px;
+  --st-text-lg:          16px;
+  --st-text-xl:          20px;
+  --st-font-normal:      400;
+  --st-font-medium:      500;
+  --st-font-semibold:    600;
+
+  /* ── 间距 ────────────────────────────────── */
+  --st-space-1:  4px;
+  --st-space-2:  8px;
+  --st-space-3:  12px;
+  --st-space-4:  16px;
+  --st-space-5:  20px;
+  --st-space-6:  24px;
+  --st-space-8:  32px;
+
+  /* ── 过渡动画 ────────────────────────────── */
+  --st-transition:       0.15s ease;
+  --st-transition-slow:  0.25s ease;
+
+  /* ── 工具栏按钮 ──────────────────────────── */
+  --st-btn-height:       28px;
+  --st-btn-padding:      0 8px;
+  --st-btn-radius:       var(--st-radius-sm);
+  --st-btn-font:         var(--st-text-sm);
+  --st-btn-gap:          4px;
+  --st-btn-icon-size:    14px;
+
+  /* ── 字段类型颜色 ────────────────────────── */
+  --st-field-text:       #646a73;
+  --st-field-number:     #0fc6c2;
+  --st-field-select:     #7b5ef8;
+  --st-field-date:       #f5a623;
+  --st-field-person:     #34c759;
+  --st-field-link:       #1456F0;
+  --st-field-attach:     #f53f3f;
+  --st-field-formula:    #ff7d00;
+  --st-field-ai:         #7b5ef8;
+  --st-field-lookup:     #0fc6c2;
+  --st-field-rollup:     #ff7d00;
+
+  /* ── 选择标签颜色 (飞书选项色板) ─────────── */
+  --st-tag-red:          #fff1f0; --st-tag-red-text:    #f53f3f;
+  --st-tag-orange:       #fff7e8; --st-tag-orange-text: #ff7d00;
+  --st-tag-yellow:       #fffbe8; --st-tag-yellow-text: #faad14;
+  --st-tag-green:        #e8ffea; --st-tag-green-text:  #00b42a;
+  --st-tag-cyan:         #e8fffb; --st-tag-cyan-text:   #00b5d8;
+  --st-tag-blue:         #e8f3ff; --st-tag-blue-text:   #165dff;
+  --st-tag-purple:       #f5e8ff; --st-tag-purple-text: #7b5ef8;
+  --st-tag-gray:         #f5f6f7; --st-tag-gray-text:   #646a73;
+}
+
+/* ── 全局字体重置 ────────────────────────────── */
+* {
+  font-family: var(--st-font-family);
+  box-sizing: border-box;
+}
+
+/* ── 滚动条样式 ──────────────────────────────── */
+::-webkit-scrollbar        { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: var(--st-border-strong); border-radius: var(--st-radius-full); }
+::-webkit-scrollbar-thumb:hover { background: var(--st-text-muted); }
+::-webkit-scrollbar-corner { background: transparent; }
+
+/* ── 飞书风格按钮 ────────────────────────────── */
+.feishu-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--st-btn-gap);
+  height: var(--st-btn-height);
+  padding: var(--st-btn-padding);
+  font-size: var(--st-btn-font);
+  font-weight: var(--st-font-medium);
+  color: var(--st-text-primary);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--st-btn-radius);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background var(--st-transition), color var(--st-transition);
+  user-select: none;
+}
+.feishu-btn:hover { background: var(--st-bg-hover); }
+.feishu-btn.active { background: var(--st-bg-active); color: var(--st-brand); }
+.feishu-btn-primary {
+  background: var(--st-brand);
+  color: var(--st-brand-text);
+  border-color: var(--st-brand);
+}
+.feishu-btn-primary:hover { background: var(--st-brand-hover); border-color: var(--st-brand-hover); }
+.feishu-btn i, .feishu-btn .feishu-icon { font-size: var(--st-btn-icon-size); flex-shrink: 0; }
+
+/* ── 飞书风格输入框 ──────────────────────────── */
+.feishu-input {
+  width: 100%;
+  height: 32px;
+  padding: 0 10px;
+  font-size: var(--st-text-md);
+  color: var(--st-text-primary);
+  background: var(--st-bg-surface);
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius-sm);
+  outline: none;
+  transition: border-color var(--st-transition), box-shadow var(--st-transition);
+}
+.feishu-input:hover { border-color: var(--st-border-strong); }
+.feishu-input:focus {
+  border-color: var(--st-border-focus);
+  box-shadow: 0 0 0 2px rgba(20, 86, 240, 0.12);
+}
+.feishu-input::placeholder { color: var(--st-text-muted); }
+
+/* ── 飞书风格标签 ────────────────────────────── */
+.feishu-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 8px;
+  height: 22px;
+  font-size: var(--st-text-sm);
+  font-weight: var(--st-font-medium);
+  border-radius: var(--st-radius-full);
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── 飞书风格下拉菜单 ────────────────────────── */
+.feishu-dropdown {
+  background: var(--st-bg-surface);
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius-md);
+  box-shadow: var(--st-shadow-dropdown);
+  padding: 4px;
+  min-width: 160px;
+  z-index: 1000;
+}
+.feishu-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  font-size: var(--st-text-md);
+  color: var(--st-text-primary);
+  border-radius: var(--st-radius-sm);
+  cursor: pointer;
+  transition: background var(--st-transition);
+}
+.feishu-dropdown-item:hover { background: var(--st-bg-hover); }
+.feishu-dropdown-item.danger { color: var(--st-danger); }
+.feishu-dropdown-divider { height: 1px; background: var(--st-border-light); margin: 4px 0; }
+
+/* ── 飞书风格 Badge ───────────────────────────── */
+.feishu-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  font-size: 10px;
+  font-weight: var(--st-font-semibold);
+  background: var(--st-brand);
+  color: var(--st-brand-text);
+  border-radius: var(--st-radius-full);
+  line-height: 1;
+}
+
+/* ── 飞书风格分割线 ──────────────────────────── */
+.feishu-divider { width: 1px; height: 16px; background: var(--st-border); flex-shrink: 0; margin: 0 4px; }
+
+/* ── 飞书风格抽屉 ────────────────────────────── */
+.feishu-drawer {
+  position: fixed;
+  top: 0; right: 0; bottom: 0;
+  width: 360px;
+  background: var(--st-bg-surface);
+  border-left: 1px solid var(--st-border);
+  box-shadow: var(--st-shadow-lg);
+  display: flex;
+  flex-direction: column;
+  z-index: 500;
+}
+.feishu-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  height: 48px;
+  border-bottom: 1px solid var(--st-border);
+  font-size: var(--st-text-md);
+  font-weight: var(--st-font-semibold);
+  color: var(--st-text-primary);
+  flex-shrink: 0;
+}
+.feishu-drawer-body { flex: 1; overflow-y: auto; padding: 16px; }
+
+/* ── 右键菜单 ────────────────────────────────── */
+.feishu-context-menu {
+  position: fixed;
+  background: var(--st-bg-surface);
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius-md);
+  box-shadow: var(--st-shadow-dropdown);
+  padding: 4px;
+  min-width: 180px;
+  z-index: 9999;
+  font-size: var(--st-text-md);
+  user-select: none;
+}
+.feishu-context-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  color: var(--st-text-primary);
+  border-radius: var(--st-radius-sm);
+  cursor: pointer;
+  transition: background var(--st-transition);
+}
+.feishu-context-menu-item:hover { background: var(--st-bg-hover); }
+.feishu-context-menu-item.danger { color: var(--st-danger); }
+.feishu-context-menu-item .menu-icon { width: 16px; text-align: center; color: var(--st-text-secondary); font-size: 13px; }
+.feishu-context-menu-item.danger .menu-icon { color: var(--st-danger); }
+.feishu-context-menu-divider { height: 1px; background: var(--st-border-light); margin: 4px 0; }
+.feishu-context-menu-label { padding: 4px 10px 2px; font-size: var(--st-text-xs); color: var(--st-text-muted); }
+
+/* ── 骨架屏动画 ──────────────────────────────── */
+.feishu-skeleton {
+  background: linear-gradient(90deg, #f5f6f7 25%, #ebebeb 50%, #f5f6f7 75%);
+  background-size: 200% 100%;
+  animation: feishu-shimmer 1.4s ease infinite;
+  border-radius: var(--st-radius-sm);
+}
+@keyframes feishu-shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ── 变量别名兼容层（统一各组件的变量名差异）──── */
+:root,
+.theme-feishu {
+  /* font-weight 别名 */
+  --st-font-weight-normal:   var(--st-font-normal);
+  --st-font-weight-medium:   var(--st-font-medium);
+  --st-font-weight-semibold: var(--st-font-semibold);
+
+  /* 文字色别名 */
+  --st-text-on-brand:        var(--st-brand-text);
+  --st-text-body:            var(--st-text-primary);
+  --st-text-hint:            var(--st-text-muted);
+
+  /* 背景色别名 */
+  --st-bg-body:              var(--st-bg-surface);
+  --st-bg-card:              var(--st-bg-surface);
+  --st-bg-input:             var(--st-bg-sunken);
+  --st-bg-tag:               var(--st-bg-sunken);
+
+  /* 边框别名 */
+  --st-border-color:         var(--st-border);
+  --st-border-input:         var(--st-border);
+
+  /* 过渡别名 */
+  --st-transition-fast:      var(--st-transition);
+  --st-transition-normal:    var(--st-transition-slow);
+
+  /* z-index */
+  --st-z-toolbar:            10;
+  --st-z-panel:              100;
+  --st-z-modal:              200;
+  --st-z-dropdown:           300;
+  --st-z-tooltip:            400;
+
+  /* 选项标签背景别名 */
+  --st-tag-red-bg:           var(--st-tag-red);
+  --st-tag-orange-bg:        var(--st-tag-orange);
+  --st-tag-yellow-bg:        var(--st-tag-yellow);
+  --st-tag-green-bg:         var(--st-tag-green);
+  --st-tag-cyan-bg:          var(--st-tag-cyan);
+  --st-tag-blue-bg:          var(--st-tag-blue);
+  --st-tag-purple-bg:        var(--st-tag-purple);
+  --st-tag-gray-bg:          var(--st-tag-gray);
+}

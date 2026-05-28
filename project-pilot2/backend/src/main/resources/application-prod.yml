@@ -1,0 +1,53 @@
+# 生产环境配置
+# 所有敏感信息必须通过环境变量注入
+server:
+  port: ${SERVER_PORT:18080}
+
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+
+# JWT 配置
+jwt:
+  secret: ${JWT_SECRET}
+  expiration: ${JWT_EXPIRATION:86400000}
+
+# 腾讯云 COS 配置
+cos:
+  secret-id: ${COS_SECRET_ID}
+  secret-key: ${COS_SECRET_KEY}
+  region: ${COS_REGION:ap-shanghai}
+  bucket: ${COS_BUCKET}
+  url-expiration: ${COS_URL_EXPIRATION:3600}
+
+# AI 服务配置
+ai:
+  dashscope:
+    api-key: ${DASHSCOPE_API_KEY}
+    base-url: ${DASHSCOPE_BASE_URL:https://dashscope.aliyuncs.com/compatible-mode/v1}
+  model: ${AI_MODEL:qwen-plus}
+  temperature: ${AI_TEMPERATURE:0.7}
+  max-tokens: ${AI_MAX_TOKENS:2000}
+  top-p: ${AI_TOP_P:0.8}
+  enable-thinking: false
+  chat:
+    history:
+      retention-days: ${CHAT_HISTORY_RETENTION_DAYS:30}
+  milvus:
+    host: ${MILVUS_HOST:localhost}
+    port: ${MILVUS_PORT:19530}
+    database: ${MILVUS_DATABASE:default}
+    collection: ${MILVUS_COLLECTION:documents}
+
+# 生产环境日志配置
+logging:
+  level:
+    com.projectpilot: INFO
+    org.springframework.security: WARN

@@ -1,0 +1,14 @@
+# Minimal contract: DB_URL + DB_USERNAME + DB_PASSWORD.
+# smoke-test.ps1 will derive DB_HOST / DB_PORT / dbName from DB_URL when possible.
+$env:DB_URL='jdbc:mysql://localhost:3306/project_pilot?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true'
+$env:DB_USERNAME='root'
+$env:DB_PASSWORD='FILL_ME'
+
+# Optional overrides only when you want to bypass DB_URL parsing.
+# $env:DB_HOST='localhost'
+# $env:DB_PORT='3306'
+# $env:DB_NAME='project_pilot'
+
+$env:REDIS_HOST='localhost'
+$env:REDIS_PORT='6379'
+$env:REDIS_PASSWORD=''

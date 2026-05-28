@@ -1,0 +1,43 @@
+# Dependencies
+frontend/node_modules/
+backend/.m2/
+
+# Build artifacts
+frontend/dist/
+backend/target/
+
+# Env files
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+!backend/.env.example
+!frontend/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temp / local generated files
+backend/.tmp*
+backend/.tmp_lombok_test/
+backend/*.class
+backend/cp.txt
+backend/uploads/
+frontend/run-logs/
+frontend/release/*.zip
+release/**/*.zip
+
+# Embedded reference repos
+references/JeecgBoot/
+references/ruoyi-vue-pro/

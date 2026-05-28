@@ -1,0 +1,1 @@
+[{"name": "Main bundle", "path": "dist/assets/index-*.js", "limit": "300 KB"}, {"name": "DocumentDetail", "path": "dist/assets/DocumentDetail-*.js", "limit": "200 KB"}, {"name": "Dashboard", "path": "dist/assets/Dashboard-*.js", "limit": "150 KB"}, {"name": "SmartTableIndex", "path": "dist/assets/SmartTableIndex-*.js", "limit": "100 KB"}]
